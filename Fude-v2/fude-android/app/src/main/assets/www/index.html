@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="fude-build" content="2026122805">
+<meta name="fude-build" content="2026122806">
 <script>
 /* Fude: se c'è una versione più recente dei contenuti già scaricata, la usa al posto di questa */
 (function(){var B=2026122704;try{var c=localStorage.getItem("fude.code"),cb=+(localStorage.getItem("fude.code.b")||0);
@@ -3182,7 +3182,7 @@ const RAW="https://raw.githubusercontent.com/ziliofrancesco2-cloud/fude-app/main
 try{localStorage.setItem("fude.code.t","0")}catch(e){}
 checkUpdate=async function(force){
   if(!IS_APP)return;
-  try{const last=+(localStorage.getItem("fude.updchk")||0);if(!force&&Date.now()-last<3*3600e3)return;localStorage.setItem("fude.updchk",Date.now())}catch(e){}
+  try{const last=+(localStorage.getItem("fude.updchk")||0);if(!force&&Date.now()-last<15*60e3)return;localStorage.setItem("fude.updchk",Date.now())}catch(e){}
   try{const v=await fetch(RAW+"version.txt?t="+Date.now(),{cache:"no-store"});if(!v.ok)return;const txt=await v.text();
     const build=+(txt.match(/build\s*=\s*(\d+)/)||[])[1]||0,apk=+(txt.match(/apk\s*=\s*(\d+)/)||[])[1]||0;
     let mine=0;try{mine=NATIVE.versionCode()}catch(e){}
