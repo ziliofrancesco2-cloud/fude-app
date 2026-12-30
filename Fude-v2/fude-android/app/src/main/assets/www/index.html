@@ -2,10 +2,10 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="fude-build" content="2026123002">
+<meta name="fude-build" content="2026123003">
 <script>
 /* Fude: se c'è una versione più recente dei contenuti già scaricata, la usa al posto di questa */
-(function(){var B=2026122704;try{var c=localStorage.getItem("fude.code"),cb=+(localStorage.getItem("fude.code.b")||0);
+(function(){try{var B=+((document.querySelector('meta[name="fude-build"]')||{}).content||0);var c=localStorage.getItem("fude.code"),cb=+(localStorage.getItem("fude.code.b")||0);
 if(!c||cb<=B)return;var t=+(localStorage.getItem("fude.code.t")||0);
 if(t>=2){localStorage.removeItem("fude.code");localStorage.removeItem("fude.code.b");localStorage.setItem("fude.code.bad",String(cb));return}
 localStorage.setItem("fude.code.t",String(t+1));
