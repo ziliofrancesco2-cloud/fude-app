@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="fude-build" content="2026123001">
+<meta name="fude-build" content="2026123002">
 <script>
 /* Fude: se c'è una versione più recente dei contenuti già scaricata, la usa al posto di questa */
 (function(){var B=2026122704;try{var c=localStorage.getItem("fude.code"),cb=+(localStorage.getItem("fude.code.b")||0);
@@ -426,6 +426,48 @@ a.tbtn{text-decoration:none;display:inline-block}
 .kil-tabs button.on{background:var(--shu);border-color:var(--shu);color:#fff}
 .kil-t{width:min(260px,70vw);aspect-ratio:1;margin:0 auto;border-radius:14px;background-color:#f6f0e8;background-repeat:no-repeat}
 .kil-p{margin-top:10px;font-size:14px;line-height:1.7;text-align:center}.kil-p .jp{font-size:18px}.kil-c{white-space:nowrap}
+</style>
+<style>body.gm-open{overflow:hidden}
+.gm{position:fixed;inset:0;z-index:9999;background:#0b0d1a;color:#fff;overflow-y:auto;font-family:inherit}
+.gm-bg{position:fixed;inset:0;background-size:cover;background-position:center;filter:saturate(1.05)}
+.gm-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,30,.55),rgba(10,12,30,.15) 30%,rgba(10,12,30,.6))}
+.gm-x{position:fixed;top:12px;right:12px;z-index:3;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:18px}
+.gm-in{position:relative;z-index:2;max-width:480px;margin:0 auto;padding:56px 16px 40px;min-height:100%;box-sizing:border-box}
+.gm-title{text-align:center;text-shadow:0 2px 10px rgba(0,0,0,.6)}.gm-title .jp{display:block;font-size:40px;font-weight:900;letter-spacing:.06em}
+.gm-title b{display:block;font-size:22px;margin-top:2px}.gm-title small{opacity:.85}
+.gm-menu{display:grid;gap:12px;margin-top:22px}
+.gm-card{display:flex;gap:12px;align-items:center;text-align:left;padding:10px;border-radius:18px;border:1px solid rgba(255,255,255,.2);background:rgba(15,18,40,.72);color:#fff;backdrop-filter:blur(6px)}
+.gm-thumb{flex:0 0 78px;height:104px;border-radius:12px;background-size:cover;background-position:center}
+.gm-ct{display:flex;flex-direction:column;gap:2px}.gm-ct .jp{font-size:20px}.gm-ct small{opacity:.8;line-height:1.35}
+.gm-best{margin-top:14px;font-size:12px;opacity:.85;text-align:center}
+.gm-host{position:fixed;bottom:0;width:150px;z-index:1;pointer-events:none;filter:drop-shadow(0 8px 12px rgba(0,0,0,.4));animation:gmBob 2.4s ease-in-out infinite}
+.gm-host-l{left:-10px}.gm-host-r{right:-12px}.gm-host-c{left:50%;transform:translateX(-50%);width:200px;animation:none}
+@keyframes gmBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.gm-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;text-shadow:0 1px 6px #000}.gm-top b{font-size:15px;text-align:center;flex:1}
+.gm-cut,.gm-clock{background:rgba(0,0,0,.45);padding:4px 10px;border-radius:999px;white-space:nowrap}.gm-clock.warn{background:#c4302b}
+.gm-stage{position:relative;margin:18px auto 8px;width:300px;height:300px}
+.gm-cv{width:300px;height:300px;display:block;filter:drop-shadow(0 10px 16px rgba(0,0,0,.45))}
+.gm-sky{filter:drop-shadow(0 0 14px rgba(255,220,120,.35))}
+.gm-stage .gm-host{position:absolute;bottom:-30px;right:-90px;width:140px}
+.gm-slash.hit{animation:gmHit .35s ease}@keyframes gmHit{0%{transform:translateX(0) rotate(0)}40%{transform:translateX(-26px) rotate(-12deg)}100%{transform:translateX(0) rotate(0)}}
+.gm-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:22px}
+.gm-opt{padding:12px 8px;border-radius:14px;border:2px solid rgba(255,255,255,.25);background:rgba(15,18,40,.78);color:#fff;font-size:15px;font-weight:600}
+.gm-opt.jp{font-size:19px}.gm-opt.ok{background:#2f9e5a;border-color:#7fe0a5}.gm-opt.ko{background:#7a2230;border-color:#e0667a;opacity:.7}
+.gm-rev{margin-top:14px;padding:14px;border-radius:18px;background:rgba(246,240,232,.95);color:#1f1d1b;text-align:center}
+.gm-revk{font-size:64px;font-weight:900;line-height:1}.gm-revr{font-size:20px;margin-top:4px}.gm-revm{font-weight:700}.gm-revw{font-size:14px;margin-top:6px}
+.gm-pts{margin:8px 0;font-weight:700;color:#c4302b}
+.gm-kit{height:360px}.gm-sumo{position:absolute;left:64%;bottom:60px;width:250px;transform:translateX(-50%) scale(1.15);transform-origin:50% 100%;transition:transform .1s linear;animation:none}
+.gm-jar{position:absolute;left:24%;bottom:-6px;z-index:2;transform:translateX(-50%);width:120px;height:150px;border-radius:26px 26px 34px 34px;background:linear-gradient(90deg,#e9e1d2,#fffaf0 45%,#d9cdb8);box-shadow:0 10px 20px rgba(0,0,0,.4);display:grid;place-items:center}
+.gm-lid{position:absolute;top:-16px;left:14px;right:14px;height:26px;border-radius:12px;background:linear-gradient(#8a5a34,#5a3720)}
+.gm-lab{writing-mode:vertical-rl;font-size:32px;font-weight:900;color:#1f1d1b;padding:10px 8px;border:3px solid #c4302b;border-radius:8px;background:#fffaf0}
+.gm-jar.pop{animation:gmPop .35s ease}@keyframes gmPop{0%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.12)}100%{transform:translateX(-50%) scale(1)}}
+.gm-kit+.gm-opts{grid-template-columns:1fr}
+.gm-msg{margin-top:12px;text-align:center;text-shadow:0 1px 6px #000;min-height:22px}
+.gm-learn{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.gm-lk{background:rgba(246,240,232,.95);color:#1f1d1b;border-radius:14px;padding:8px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.gm-lt{width:84px;height:84px;border-radius:10px;background-color:#f6f0e8;background-repeat:no-repeat;display:grid;place-items:center;font-size:44px;font-weight:900}
+.gm-lk b{font-size:18px}.gm-lk small{font-size:11px}
+.gm-row{display:flex;gap:10px;justify-content:center;margin-top:18px}.gm-next{margin-top:8px}
 </style>
 </head>
 <body>
@@ -3298,6 +3340,152 @@ hydrateImgs=function(root){
   hydrateImgsV11(root);
 };
 kilLoad();
+// ===== Dojo dei kanji: minigiochi (scultura di ghiaccio, costellazioni, cucina del sumo) =====
+const GM_BASE=K3D_BASE.replace(/k3d\/$/,"game/");
+const GM_FOREIGN={"米":"america","仏":"francia","韓":"corea","独":"germania"};
+const GM_HOSTS=["samurai","ninja","geisha","monaco","sumo"];
+const GM_FONT='"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif';
+function gmPool(){const all=items().filter(x=>x.kanji&&x.m);return all.length>=8?all:KANJI.map(e=>({w:e[0],m:e[1],on:e[2],kun:e[3],ex:e[5]||[]}))}
+function gmPick(arr,n,rnd=Math.random){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)}
+function gmHost(k){return GM_FOREIGN[k]||GM_HOSTS[Math.floor(Math.random()*GM_HOSTS.length)]}
+function gmChar(name,ok){return `${GM_BASE}ch_${name}_${ok===false?"ko":"ok"}.webp`}
+function gmRead(it){const k=(it.kun||"").split("・")[0].replace(/-/g,"");return k||((it.on||"").split("・")[0])}
+function gmKata2Hira(s){return s.replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60))}
+function gmOptions(it,pool,kind){
+  const val=x=>kind==="m"?x.m.split(",")[0].trim():gmKata2Hira(gmRead(x));
+  const right=val(it);const others=gmPick(pool.filter(x=>x.w!==it.w&&val(x)&&val(x)!==right),12).map(val);
+  const opts=[right];for(const o of others){if(opts.length>=4)break;if(!opts.includes(o))opts.push(o)}
+  return {right,opts:gmPick(opts,opts.length)}}
+function gmKanjiMask(ch,S){const c=document.createElement("canvas");c.width=c.height=S;const x=c.getContext("2d");
+  x.fillStyle="#000";x.textAlign="center";x.textBaseline="middle";x.font=`900 ${Math.round(S*0.86)}px ${GM_FONT}`;x.fillText(ch,S/2,S*0.53);return c}
+// --- schermata comune
+let GM=null;
+function gmClose(){if(GM&&GM.timer)clearInterval(GM.timer);if(GM&&GM.raf)cancelAnimationFrame(GM.raf);const o=document.querySelector(".gm");if(o)o.remove();GM=null;document.body.classList.remove("gm-open")}
+function gmShell(bg,inner){gmClose();const o=document.createElement("div");o.className="gm";o.innerHTML=`<div class="gm-bg" style="background-image:url('${GM_BASE}${bg}.webp')"></div><button class="gm-x" aria-label="Chiudi">✕</button><div class="gm-in">${inner}</div>`;
+  document.body.appendChild(o);document.body.classList.add("gm-open");o.querySelector(".gm-x").onclick=gmClose;return o}
+function openGames(){
+  const games=[["ice","氷の彫刻","Scultura di ghiaccio","Il ninja scolpisce il blocco: indovina il kanji prima dell'ultimo colpo.","bg_festival"],
+               ["star","星座","Collega le stelle","Le stelle disegnano un kanji tratto dopo tratto: leggilo prima dell'ultima linea.","bg_lake"],
+               ["sumo","相撲の台所","La cucina del sumo","Leggi i barattoli prima che il sumo li afferri!","bg_kitchen"]];
+  const o=gmShell("bg_dojo",`<div class="gm-title"><span class="jp">漢字道場</span><b>Dojo dei kanji</b><small>Minigiochi con i kanji del tuo livello</small></div>
+   <div class="gm-menu">${games.map(([id,jp,it,d,bg])=>`<button class="gm-card" data-g="${id}"><span class="gm-thumb" style="background-image:url('${GM_BASE}${bg}.webp')"></span><span class="gm-ct"><b class="jp">${jp}</b><b>${it}</b><small>${d}</small></span></button>`).join("")}</div>
+   <div class="gm-best">${games.map(([id,,it])=>`<span>${it}: <b>${(gmBest()[id]||0)}</b></span>`).join(" · ")}</div>
+   <img class="gm-host gm-host-l" src="${gmChar("samurai")}" alt=""><img class="gm-host gm-host-r" src="${gmChar("geisha")}" alt="">`);
+  o.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>({ice:gmIce,star:gmStar,sumo:gmSumo})[b.dataset.g]())}
+function gmBest(){try{return JSON.parse(localStorage.getItem("fude.gmbest")||"{}")}catch(e){return {}}}
+function gmSaveBest(id,v){const b=gmBest();if(v>(b[id]||0)){b[id]=v;try{localStorage.setItem("fude.gmbest",JSON.stringify(b))}catch(e){}return true}return false}
+function gmReveal(it,extra){const w=(it.ex||[])[0];return `<div class="gm-rev"><div class="gm-revk jp">${it.w}</div>
+  <div class="gm-revr jp">${esc(gmKata2Hira(gmRead(it)))}</div><div class="gm-revm">${esc(it.m)}</div>${w?`<div class="gm-revw"><b class="jp">${esc(w[0])}</b> <span class="jp">${esc(w[1])}</span> · ${esc(w[2])}</div>`:""}${extra||""}</div>`}
+function gmEnd(id,score,max,learned,host){const rec=gmSaveBest(id,score);const ok=score>=max*0.5;
+  const o=gmShell("bg_dojo",`<div class="gm-title"><span class="jp">${ok?"お見事！":"もう一度！"}</span><b>${ok?"Ottimo lavoro!":"Riprova!"}</b><small>Punteggio ${score} / ${max}${rec?" · nuovo record!":""}</small></div>
+   <div class="gm-learn">${learned.map(it=>`<div class="gm-lk"><span class="gm-lt" style="${(typeof KIL!=="undefined"&&KIL&&KIL.k[it.w]!=null)?kilBg(it.w,kilStyle()):""}">${(typeof KIL!=="undefined"&&KIL&&KIL.k[it.w]!=null)?"":it.w}</span><b class="jp">${it.w}</b><small>${esc(it.m.split(",")[0])}</small></div>`).join("")}</div>
+   <div class="gm-row"><button class="btn" data-again>Gioca ancora</button><button class="btn ghost" data-menu>Altri giochi</button></div>
+   <img class="gm-host gm-host-c" src="${gmChar(host,ok)}" alt="">`);
+  o.querySelector("[data-again]").onclick=()=>({ice:gmIce,star:gmStar,sumo:gmSumo})[id]();o.querySelector("[data-menu]").onclick=openGames}
+// --- 1. scultura di ghiaccio
+function gmIce(){const pool=gmPool();const round=gmPick(pool,5);let r=0,score=0;const S=300,N=7;
+  const next=()=>{if(r>=round.length)return gmEnd("ice",score,round.length*N*N,round,"ninja");
+    const it=round[r];const host=gmHost(it.w);const {right,opts}=gmOptions(it,pool,"m");
+    const o=gmShell("bg_festival",`<div class="gm-top"><span>Round ${r+1}/${round.length}</span><b>Indovina il kanji prima dell'ultimo colpo</b><span class="gm-cut">Colpo 0 / ${N*N}</span></div>
+      <div class="gm-stage"><canvas width="${S}" height="${S}" class="gm-cv"></canvas><img class="gm-host gm-host-r gm-slash" src="${gmChar(host)}" alt=""></div>
+      <div class="gm-opts">${opts.map(t=>`<button class="gm-opt" data-v="${esc(t)}">${esc(t)}</button>`).join("")}</div>`);
+    const cv=o.querySelector("canvas"),x=cv.getContext("2d");const m=gmKanjiMask(it.w,S);
+    const ice=document.createElement("canvas");ice.width=ice.height=S;const ix=ice.getContext("2d");
+    const g=ix.createLinearGradient(0,0,S,S);g.addColorStop(0,"#7cc8f2");g.addColorStop(.5,"#2f86c6");g.addColorStop(1,"#174f86");ix.fillStyle=g;ix.fillRect(0,0,S,S);
+    ix.globalCompositeOperation="destination-in";ix.drawImage(m,0,0);ix.globalCompositeOperation="source-over";
+    // schegge: griglia irregolare
+    const P=[];for(let j=0;j<=N;j++){P[j]=[];for(let i=0;i<=N;i++){const e=(i==0||i==N||j==0||j==N)?0:S/N*0.28;P[j][i]=[i*S/N+(Math.random()-.5)*e,j*S/N+(Math.random()-.5)*e]}}
+    const sh=[];for(let j=0;j<N;j++)for(let i=0;i<N;i++)sh.push({p:[P[j][i],P[j][i+1],P[j+1][i+1],P[j+1][i]],on:true,dy:0,vy:0});
+    const order=gmPick(sh.map((_,i)=>i),sh.length);let cut=0,done=false,falling=[];
+    const draw=()=>{x.clearRect(0,0,S,S);x.drawImage(ice,0,0);
+      // contorno lucido del kanji
+      x.save();x.globalAlpha=.35;x.drawImage(m,-2,-2);x.restore();
+      for(const s of sh){if(!s.on&&s.dy>S*1.5)continue;x.save();x.translate(0,s.dy);x.beginPath();s.p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.closePath();
+        x.fillStyle=s.on?"rgba(178,226,250,.93)":"rgba(178,226,250,.6)";x.fill();x.strokeStyle="rgba(255,255,255,.85)";x.lineWidth=1.5;x.stroke();
+        x.strokeStyle="rgba(255,255,255,.35)";x.beginPath();x.moveTo(s.p[0][0]+6,s.p[0][1]+6);x.lineTo(s.p[2][0]-8,s.p[2][1]-10);x.stroke();x.restore()}
+      for(const s of sh)if(!s.on){s.vy+=0.9;s.dy+=s.vy}
+      GM.raf=requestAnimationFrame(draw)};
+    GM={raf:0,timer:0};draw();
+    const finish=(win)=>{done=true;clearInterval(GM.timer);sh.forEach(s=>{if(s.on){s.on=false}});const pts=win?Math.max(1,N*N-cut):0;score+=pts;
+      o.querySelectorAll(".gm-opt").forEach(b=>{b.disabled=true;if(b.dataset.v===right)b.classList.add("ok")});
+      o.querySelector(".gm-host").src=gmChar(host,win);
+      o.querySelector(".gm-opts").insertAdjacentHTML("afterend",gmReveal(it,`<div class="gm-pts">${win?`+${pts} punti (al colpo ${cut})`:"Il blocco è finito…"}</div><button class="btn gm-next">Avanti</button>`));
+      o.querySelector(".gm-next").onclick=()=>{r++;next()}};
+    GM.timer=setInterval(()=>{if(done)return;const s=sh[order[cut]];s.on=false;s.vy=-3;cut++;o.querySelector(".gm-cut").textContent=`Colpo ${cut} / ${N*N}`;
+      const h=o.querySelector(".gm-slash");h.classList.remove("hit");void h.offsetWidth;h.classList.add("hit");if(cut>=sh.length)finish(false)},520);
+    o.querySelectorAll(".gm-opt").forEach(b=>b.onclick=()=>{if(done)return;if(b.dataset.v===right)finish(true);else{b.classList.add("ko");b.disabled=true}})};
+  next()}
+// --- 2. costellazioni: scheletro del kanji -> linee tra stelle
+function gmSkeleton(ch,G){const m=gmKanjiMask(ch,G);const d=m.getContext("2d").getImageData(0,0,G,G).data;const a=new Uint8Array(G*G);
+  for(let i=0;i<G*G;i++)a[i]=d[i*4+3]>110?1:0;
+  const P=(x,y)=>(x<0||y<0||x>=G||y>=G)?0:a[y*G+x];let ch2=true;
+  while(ch2){ch2=false;for(let pass=0;pass<2;pass++){const del=[];for(let y=1;y<G-1;y++)for(let x=1;x<G-1;x++){if(!a[y*G+x])continue;
+    const n=[P(x,y-1),P(x+1,y-1),P(x+1,y),P(x+1,y+1),P(x,y+1),P(x-1,y+1),P(x-1,y),P(x-1,y-1)];const B=n.reduce((s,v)=>s+v,0);if(B<2||B>6)continue;
+    let A=0;for(let k=0;k<8;k++)if(!n[k]&&n[(k+1)%8])A++;if(A!==1)continue;
+    if(pass===0){if(n[0]*n[2]*n[4])continue;if(n[2]*n[4]*n[6])continue}else{if(n[0]*n[2]*n[6])continue;if(n[0]*n[4]*n[6])continue}del.push(y*G+x)}
+    if(del.length){ch2=true;del.forEach(i=>a[i]=0)}}}
+  const nb=(i)=>{const x=i%G,y=(i/G)|0,r=[];for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){if(!dx&&!dy)continue;if(P(x+dx,y+dy))r.push((y+dy)*G+x+dx)}return r};
+  const deg=i=>nb(i).length;const seen=new Set();const paths=[];
+  const nodes=[];for(let i=0;i<G*G;i++)if(a[i]&&deg(i)!==2)nodes.push(i);
+  const ek=(p,q)=>p<q?p+"_"+q:q+"_"+p;
+  for(const s of nodes)for(const f of nb(s)){if(seen.has(ek(s,f)))continue;const path=[s];let prev=s,cur=f;seen.add(ek(s,f));
+    while(true){path.push(cur);if(deg(cur)!==2)break;const nx=nb(cur).find(q=>q!==prev&&!seen.has(ek(cur,q)));if(nx==null)break;seen.add(ek(cur,nx));prev=cur;cur=nx}
+    if(path.length>=3)paths.push(path.map(i=>[i%G,(i/G)|0]))}
+  const dp=(pts,eps)=>{if(pts.length<3)return pts;let mi=0,md=0;const [a1,b1]=[pts[0],pts[pts.length-1]];
+    for(let i=1;i<pts.length-1;i++){const p=pts[i];const L=Math.hypot(b1[0]-a1[0],b1[1]-a1[1])||1;const dd=Math.abs((b1[1]-a1[1])*p[0]-(b1[0]-a1[0])*p[1]+b1[0]*a1[1]-b1[1]*a1[0])/L;if(dd>md){md=dd;mi=i}}
+    return md>eps?dp(pts.slice(0,mi+1),eps).slice(0,-1).concat(dp(pts.slice(mi),eps)):[a1,b1]};
+  const lines=[];for(const p of paths){const q=dp(p,1.6);for(let i=0;i<q.length-1;i++){const L=Math.hypot(q[i+1][0]-q[i][0],q[i+1][1]-q[i][1]);if(L>=2.5)lines.push([q[i],q[i+1]])}}
+  lines.sort((u,v)=>(Math.min(u[0][1],u[1][1])-Math.min(v[0][1],v[1][1]))*2+(Math.min(u[0][0],u[1][0])-Math.min(v[0][0],v[1][0])));
+  return {lines,G}}
+function gmStar(){const pool=gmPool();const round=gmPick(pool,5);let r=0,score=0,maxs=0;const S=300;
+  const next=()=>{if(r>=round.length)return gmEnd("star",score,maxs,round,"geisha");
+    const it=round[r];const host=gmHost(it.w);const {right,opts}=gmOptions(it,pool,"r");const {lines,G}=gmSkeleton(it.w,56);const k=S/G;maxs+=lines.length;
+    const o=gmShell("bg_lake",`<div class="gm-top"><span>Round ${r+1}/${round.length}</span><b>Collega le stelle: come si legge?</b><span class="gm-cut">0 / ${lines.length} linee</span></div>
+      <div class="gm-stage"><canvas width="${S}" height="${S}" class="gm-cv gm-sky"></canvas><img class="gm-host gm-host-r" src="${gmChar(host)}" alt=""></div>
+      <div class="gm-opts">${opts.map(t=>`<button class="gm-opt jp" data-v="${esc(t)}">${esc(t)}</button>`).join("")}</div>`);
+    const cv=o.querySelector("canvas"),x=cv.getContext("2d");let shown=0,prog=0,done=false;const stars=[];
+    lines.forEach(l=>l.forEach(p=>{if(!stars.some(s=>Math.hypot(s[0]-p[0],s[1]-p[1])<1.5))stars.push(p)}));
+    const tw=stars.map(()=>Math.random()*6);
+    const draw=(t)=>{x.clearRect(0,0,S,S);x.lineCap="round";
+      for(let i=0;i<shown+(done?0:1)&&i<lines.length;i++){const l=lines[i];const f=i<shown?1:prog;const [a1,b1]=l;
+        const ex=a1[0]+(b1[0]-a1[0])*f,ey=a1[1]+(b1[1]-a1[1])*f;
+        x.strokeStyle="rgba(255,214,110,.35)";x.lineWidth=12;x.beginPath();x.moveTo(a1[0]*k,a1[1]*k);x.lineTo(ex*k,ey*k);x.stroke();
+        x.strokeStyle="#fff3c4";x.lineWidth=4;x.beginPath();x.moveTo(a1[0]*k,a1[1]*k);x.lineTo(ex*k,ey*k);x.stroke()}
+      stars.forEach((s,i)=>{const lit=lines.slice(0,shown+1).some(l=>l.some(p=>Math.hypot(p[0]-s[0],p[1]-s[1])<1.5));const tt=(t||0)/400+tw[i];
+        x.fillStyle=lit?"#fff6cf":"rgba(255,255,255,.28)";x.beginPath();x.arc(s[0]*k,s[1]*k,(lit?4.5:2.5)+Math.sin(tt)*0.8,0,7);x.fill()});
+      if(!done){const now=t||0;const dt=Math.min(100,now-(GM.lt||now));GM.lt=now;prog+=dt/850;if(prog>=1){prog=0;shown++;o.querySelector(".gm-cut").textContent=`${shown} / ${lines.length} linee`;if(shown>=lines.length)finish(false)}}
+      GM.raf=requestAnimationFrame(draw)};
+    GM={raf:0};GM.raf=requestAnimationFrame(draw);
+    const finish=(win)=>{if(done)return;done=true;shown=lines.length;const pts=win?Math.max(1,lines.length-shown0()):0;score+=pts;
+      o.querySelectorAll(".gm-opt").forEach(b=>{b.disabled=true;if(b.dataset.v===right)b.classList.add("ok")});o.querySelector(".gm-host").src=gmChar(host,win);
+      o.querySelector(".gm-opts").insertAdjacentHTML("afterend",gmReveal(it,`<div class="gm-pts">${win?`+${pts} punti`:"Costellazione completa…"}</div><button class="btn gm-next">Avanti</button>`));
+      o.querySelector(".gm-next").onclick=()=>{r++;next()}};
+    let at=0;const shown0=()=>at;
+    o.querySelectorAll(".gm-opt").forEach(b=>b.onclick=()=>{if(done)return;if(b.dataset.v===right){at=shown;finish(true)}else{b.classList.add("ko");b.disabled=true}})};
+  next()}
+// --- 3. la cucina del sumo: leggi i barattoli prima che li afferri
+function gmSumo(){const pool=gmPool().filter(it=>(it.ex||[]).some(e=>e[0].length>=2&&e[0].length<=4&&!/[ぁ-ん]/.test(e[0])));const jars=gmPick(pool,6);
+  let j=0,ok=0,t=30,done=false;const learned=[];
+  const o=gmShell("bg_kitchen",`<div class="gm-top"><span class="gm-cnt">Barattolo 1/${jars.length}</span><b>Leggi il barattolo prima che il sumo lo afferri!</b><span class="gm-clock">00:30</span></div>
+    <div class="gm-stage gm-kit"><img class="gm-host gm-sumo" src="${gmChar("sumo")}" alt=""><div class="gm-jar"><span class="gm-lid"></span><span class="gm-lab jp"></span></div></div>
+    <div class="gm-opts"></div><div class="gm-msg"></div>`);
+  const sumo=o.querySelector(".gm-sumo");
+  const show=()=>{if(j>=jars.length||t<=0)return end();const it=jars[j];const ex=it.ex.find(e=>e[0].length>=2&&e[0].length<=4&&!/[ぁ-ん]/.test(e[0]));
+    const right=ex[1];const others=gmPick(pool.flatMap(p=>p.ex).filter(e=>e[1]!==right&&e[0]!==ex[0]),10).map(e=>e[1]);
+    const opts=gmPick([right,...[...new Set(others)].slice(0,2)],3);
+    o.querySelector(".gm-lab").textContent=ex[0];o.querySelector(".gm-cnt").textContent=`Barattolo ${j+1}/${jars.length}`;
+    o.querySelector(".gm-opts").innerHTML=opts.map(v=>`<button class="gm-opt jp" data-v="${esc(v)}">${esc(v)}</button>`).join("");
+    o.querySelectorAll(".gm-opt").forEach(b=>b.onclick=()=>{if(done)return;if(b.dataset.v===right){ok++;learned.push(it);o.querySelector(".gm-msg").innerHTML=`<b class="jp">${esc(ex[0])}</b> ${esc(ex[1])} · ${esc(ex[2])} ✓`;t=Math.min(30,t+2);j++;
+        const jar=o.querySelector(".gm-jar");jar.classList.remove("pop");void jar.offsetWidth;jar.classList.add("pop");show()}
+      else{b.classList.add("ko");b.disabled=true;t=Math.max(0,t-3)}})};
+  const tick=()=>{if(done)return;t-=0.1;const s=Math.max(0,t);o.querySelector(".gm-clock").textContent=`00:${String(Math.ceil(s)).padStart(2,"0")}`;
+    const f=1-s/30;sumo.style.transform=`translateX(-50%) scale(${1.15+f*0.6})`;o.querySelector(".gm-clock").classList.toggle("warn",s<8);if(s<=0)end()};
+  const end=()=>{if(done)return;done=true;clearInterval(GM.timer);const win=j>=jars.length;sumo.src=gmChar("sumo",win);
+    o.querySelector(".gm-msg").innerHTML=win?"<b>Missione compiuta!</b> Il sumo è tranquillo e sorseggia il suo tè.":"<b>Preso!</b> Il sumo ha afferrato il barattolo…";
+    o.querySelector(".gm-opts").innerHTML=`<button class="btn gm-next">Risultati</button>`;o.querySelector(".gm-next").onclick=()=>gmEnd("sumo",ok,jars.length,learned.length?learned:jars.slice(0,3),"sumo")};
+  GM={timer:setInterval(tick,100)};show()}
+
+
 // aggancio: scheda del kanji, rivelazione nella scrittura, prova kanji, schede di ripasso
 const openItemV5=openItem;
 openItem=function(key){openItemV5(key);const i=items().find(x=>x.key===key);if(i&&i.kanji&&state.imgs!==false){const ex=$("#sheet .tools");if(ex){ex.insertAdjacentHTML("beforebegin",imgSlot(i.w));hydrateImgs($("#sheet"))}}};
@@ -3559,6 +3747,8 @@ function examResult(a,s){
 }
 $("#tobBtn").insertAdjacentHTML("afterend",`<button class="btn ghost" id="examTrBtn" title="Prova di traduzione a tempo: 1 ora">Prova di traduzione</button>`);
 $("#examTrBtn").onclick=openExamMenu;
+$("#examTrBtn").insertAdjacentHTML("afterend",`<button class="btn ghost" id="gameBtn" title="Minigiochi per memorizzare i kanji">🎮 Dojo dei kanji</button>`);
+$("#gameBtn").onclick=()=>openGames();
 (function(){const s=examState();if(s&&!s.done){setTimeout(()=>{toast("Hai una prova di traduzione in corso");},1500)}})();
 
 
